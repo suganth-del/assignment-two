@@ -1,0 +1,144 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100vh;
+    background-image: url('images/f1.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    font-family: 'Montserrat', sans-serif;
+    color: white;
+    position: relative;
+}
+
+/* Dark gradient so text is readable */
+.overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to bottom, rgba(0,0,0,0.2), rgba(0,0,0,0.75));
+    z-index: 1;
+}
+
+.content {
+    position: absolute;
+    z-index: 7;
+    width: 100%;
+    text-align: center;
+    top: 3%;
+    bottom: 5%;
+    padding: 10px 20px 20px ;
+}
+.top-cast a {
+    color: white;         
+    text-decoration: none;   
+    font-weight: 600;
+    letter-spacing: 2px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.top-cast a:hover {
+    text-decoration: underline;   
+}
+
+
+
+.top-cast span {
+    margin: 0 100px;   
+    font-weight: 500;
+    letter-spacing: 3px;
+}
+
+/* Director */
+.director {
+    margin-top: 50px;
+    font-weight: 300;
+    font-size: 18px;
+    text-align: right;
+    font-style: italic;
+}
+.director span {
+    font-weight: 600;
+}
+
+/* Title */
+.title {
+    font-size: 120px;
+    letter-spacing: -5px;
+    margin: 20px 0;
+    font-weight: 700;
+}
+.f1-logo {
+    position: absolute;
+    right: 73%;
+    top: 35%;
+    width: 400px;
+}
+
+
+
+/* IMAX Text */
+.imax {
+    font-size: 36px;
+    margin-bottom: 40px;
+    margin-right: 100px;
+    letter-spacing: 1px;
+    text-align: left;
+    font-style: oblique;
+    padding-right: 50px;
+    margin-right: 100px;
+    border-right: 100px;
+}
+
+/* Long Credits */
+.credits {
+    position: absolute;
+    top: 95%;         
+    left: 3%;        
+    width: 95%;       
+    font-size: 10px;
+    line-height: 1.4;
+    text-transform: uppercase;
+    text-align: center;
+}
+
+
+/* Release Info */
+.release {
+    position:absolute;
+    top: 18%;
+    right: 13%;
+    left: 95;
+    
+}
+
+.date {
+    position: absolute;
+    top: 20%;
+    right: 14%;
+    margin-top: 10px;
+    font-size: 40px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+.quote {
+    position: absolute;
+    top: 75%;
+    left: 76%;
+    right: 40%;
+    transform: translateX(-50%);
+    width: 40%;
+    text-align: right;
+    font-size: 22px;
+    font-weight: 300;
+    font-style: italic;
+    color: #ffffff;
+    letter-spacing: 1px;
+    line-height: 1.4;
+    text-shadow: 0 2px 8px rgba(0, 0, 0, 0.7);
+}
